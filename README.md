@@ -4,9 +4,29 @@ The React front-end for a travel agency web application — the client that talk
 
 ## What it does
 
-- **Flight search and booking:** search flights and manage bookings through the REST API.
+- **Flight search and booking:** search flights and book them through the REST API, then manage them under My Bookings.
 - **Destination pages:** images, weather, directions, nearby cuisine and nearby attractions for any location, all served by the API's `/place` endpoints.
-- **Currency-aware prices:** the selected currency is handled through the API's currency-conversion gateway.
+- **Alternate routes:** get directions and alternate routes between two places.
+- **Currency-aware prices:** the selected currency is handled through the API's currency-conversion gateway, backed by the Java currency service.
+- **Dashboard:** add new flight data, which the API stores in MongoDB together with the airline logo.
+
+## Pages
+
+| Route | Page | What it does |
+| --- | --- | --- |
+| `/` | Home | Flight search and destination highlights |
+| `/booking` | Booking | Book a selected flight |
+| `/my-bookings` | My Bookings | View and manage your bookings |
+| `/destination-information` | Destination information | Images, weather, nearby cuisine and attractions for a place |
+| `/alternate-route` | Alternate routes | Directions between two places |
+| `/dashboard` | Dashboard | Add new flight data |
+
+## How it works
+
+- State is managed with Redux Toolkit — the store, actions and reducers live in `src/redux/`.
+- All API calls go through a shared Axios client in `src/api/axios.js`.
+- Routing is handled by React Router 6 in `src/routes/RouteController.jsx`.
+- The UI is built with Material UI 5 components styled with Tailwind CSS, including a shared header, flight list, destination info cards and status modals.
 
 ## Tech stack
 
