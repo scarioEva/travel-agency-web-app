@@ -1,6 +1,6 @@
 # Travel Agency Web App
 
-The React front-end for a travel agency web application — the client that talks to the Travel Agency REST API. Coursework for the Cloud Technologies module (MSc Computer Science, NTU).
+The React front-end for a travel agency web application, the client that talks to the Travel Agency REST API. Coursework for the Cloud Technologies module (MSc Computer Science, NTU).
 
 ## What it does
 
@@ -23,7 +23,7 @@ The React front-end for a travel agency web application — the client that talk
 
 ## How it works
 
-- State is managed with Redux Toolkit — the store, actions and reducers live in `src/redux/`.
+- State is managed with Redux Toolkit, the store, actions and reducers live in `src/redux/`.
 - All API calls go through a shared Axios client in `src/api/axios.js`.
 - Routing is handled by React Router 6 in `src/routes/RouteController.jsx`.
 - The UI is built with Material UI 5 components styled with Tailwind CSS, including a shared header, flight list, destination info cards and status modals.
@@ -40,8 +40,8 @@ React 18, Redux Toolkit with react-redux, Material UI 5, Tailwind CSS, Axios, Re
 
 ## Related repositories
 
-- [travel-agency-rest-api](https://github.com/scarioEva/travel-agency-rest-api) — the Node.js/Express API this app calls
-- [cur_conv_web_serivces](https://github.com/scarioEva/cur_conv_web_serivces) — the Java currency-conversion service on Tomcat
+- [travel-agency-rest-api](https://github.com/scarioEva/travel-agency-rest-api), the Node.js/Express API this app calls
+- [cur_conv_web_serivces](https://github.com/scarioEva/cur_conv_web_serivces), the Java currency-conversion service on Tomcat
 
 ## Copyright and Licence
 
